@@ -1,0 +1,16 @@
+<h1 class="titulo">Control de luces del hogar</h1>
+
+
+
+<div class="grid">
+  <div class="card" *ngFor="let luz of luces">
+    <h2>{{ luz.nombre }}</h2>
+
+    <button 
+      class="btn" 
+      [class.on]="luz.estado"
+      (click)="toggle(luz)">
+      {{ luz.estado ? 'Apagar' : 'Encender' }}
+    </button>
+  </div>
+</div>

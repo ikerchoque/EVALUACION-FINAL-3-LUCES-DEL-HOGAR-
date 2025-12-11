@@ -1,0 +1,57 @@
+/* Título centrado y con más espacio */
+.titulo {
+  text-align: center;
+  font-size: 2.4rem;
+  margin-top: 40px;         /* más separación arriba */
+  margin-bottom: 50px;      /* más separación del contenido */
+  font-weight: bold;
+}
+
+/* Grid con más separación entre tarjetas */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;                /* separación más grande entre luces */
+  max-width: 900px;
+  margin: auto;
+  padding-bottom: 40px;     /* espacio al final de la página */
+}
+
+/* Tarjeta más limpia y separada */
+.card {
+  background: #ffffff;
+  padding: 28px;            /* más espacio interno */
+  border-radius: 14px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+/* Título de cada luz */
+.card h2 {
+  margin-bottom: 25px;      /* mayor separación respecto al botón */
+  font-size: 1.3rem;
+}
+
+/* Botón más grande y separado */
+.btn {
+  background: #007bff;
+  border: none;
+  padding: 15px 22px;       /* botón más grande */
+  border-radius: 10px;
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.btn:hover {
+  background: #0056b3;
+}
+
+.btn.on {
+  background: #d9534f;
+}
+
+.btn.on:hover {
+  background: #b12b27;
+}
